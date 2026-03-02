@@ -1,0 +1,7 @@
+experiment,cores_or_executors,dataset_fraction,runtime_sec,notes
+strong,2,1.0,,baseline run
+strong,4,1.0,,more cores
+strong,8,1.0,,more cores
+weak,2,0.25,,smaller data
+weak,4,0.5,,more data with more cores
+weak,8,1.0,,full data with more cores
